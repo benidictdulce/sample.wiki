@@ -2,6 +2,8 @@
 MVVM and Clean Architecture
  - MVVM pattern separate the development of user interface from the development of business logic.
 
+      **INSERT THE IMAGE DIAGRAM OF ARCHI AND REPOSITORY PATTERN HERE!**
+
 ### Project Structure ###
 **app** - This module is responsible for data representation, This module are strictly for the creation of Fragment, Activity, ViewModel and Adapter.
 
